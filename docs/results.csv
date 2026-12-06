@@ -1,0 +1,6 @@
+applied_voltage_V,reported_adc_voltage_V,absolute_error_V,error_LSB,percentage_error,ideal_code
+4.0,4.375,0.375,3,9.375,100000
+5.0,5.375,0.375,3,7.5,101000
+6.0,6.25,0.25,2,4.167,110000
+7.0,7.25,0.25,2,3.571,111000
+7.5,7.625,0.125,1,1.667,111100
